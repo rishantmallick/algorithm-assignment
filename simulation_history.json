@@ -1,0 +1,264 @@
+[
+    {
+        "time": 1,
+        "Car A": {
+            "edge from": 1,
+            "edge to": 1,
+            "progress": 2.615613090421676
+        },
+        "Car B": {
+            "position": 49,
+            "progress": 0
+        }
+    },
+    {
+        "time": 2,
+        "Car A": {
+            "edge from": 1,
+            "edge to": 1,
+            "progress": 1.6156130904216761
+        },
+        "Car B": {
+            "position": 49,
+            "progress": 0
+        }
+    },
+    {
+        "time": 3,
+        "Car A": {
+            "edge from": 1,
+            "edge to": 1,
+            "progress": 0.6156130904216761
+        },
+        "Car B": {
+            "position": 49,
+            "progress": 0
+        }
+    },
+    {
+        "time": 4,
+        "Car A": {
+            "position": 1,
+            "point to": 1,
+            "point from": 1,
+            "progress": 0.0
+        },
+        "Car B": {
+            "position": 45,
+            "point to": 45,
+            "point from": 49,
+            "progress": 5.521936275108447
+        }
+    },
+    {
+        "time": 5,
+        "Car A": {
+            "position": 11,
+            "point to": 11,
+            "point from": 1,
+            "progress": 1.1682141891053637
+        },
+        "Car B": {
+            "position": 45,
+            "point to": 45,
+            "point from": 49,
+            "progress": 4.021936275108447
+        }
+    },
+    {
+        "time": 6,
+        "Car A": {
+            "position": 11,
+            "point to": 11,
+            "point from": 1,
+            "progress": 0.16821418910536368
+        },
+        "Car B": {
+            "position": 45,
+            "point to": 45,
+            "point from": 49,
+            "progress": 2.5219362751084473
+        }
+    },
+    {
+        "time": 7,
+        "Car A": {
+            "position": 11,
+            "point to": 11,
+            "point from": 1,
+            "progress": 0.0
+        },
+        "Car B": {
+            "position": 45,
+            "point to": 45,
+            "point from": 49,
+            "progress": 1.0219362751084473
+        }
+    },
+    {
+        "time": 8,
+        "Car A": {
+            "position": 1,
+            "point to": 1,
+            "point from": 11,
+            "progress": 0.019076299981883205
+        },
+        "Car B": {
+            "position": 45,
+            "point to": 45,
+            "point from": 49,
+            "progress": 0.0
+        }
+    },
+    {
+        "time": 9,
+        "Car A": {
+            "position": 1,
+            "point to": 1,
+            "point from": 11,
+            "progress": 0.0
+        },
+        "Car B": {
+            "position": 44,
+            "point to": 44,
+            "point from": 45,
+            "progress": 3.7680455661420345
+        }
+    },
+    {
+        "time": 10,
+        "Car A": {
+            "position": 11,
+            "point to": 11,
+            "point from": 1,
+            "progress": 0.0
+        },
+        "Car B": {
+            "position": 44,
+            "point to": 44,
+            "point from": 45,
+            "progress": 2.2680455661420345
+        }
+    },
+    {
+        "time": 11,
+        "Car A": {
+            "position": 48,
+            "point to": 48,
+            "point from": 11,
+            "progress": 5.938312391715392
+        },
+        "Car B": {
+            "position": 44,
+            "point to": 44,
+            "point from": 45,
+            "progress": 0.7680455661420345
+        }
+    },
+    {
+        "time": 12,
+        "Car A": {
+            "position": 48,
+            "point to": 48,
+            "point from": 11,
+            "progress": 4.938312391715392
+        },
+        "Car B": {
+            "position": 44,
+            "point to": 44,
+            "point from": 45,
+            "progress": 0.0
+        }
+    },
+    {
+        "time": 13,
+        "Car A": {
+            "position": 48,
+            "point to": 48,
+            "point from": 11,
+            "progress": 3.9383123917153924
+        },
+        "Car B": {
+            "position": 8,
+            "point to": 8,
+            "point from": 44,
+            "progress": 3.6034156994089086
+        }
+    },
+    {
+        "time": 14,
+        "Car A": {
+            "position": 48,
+            "point to": 48,
+            "point from": 11,
+            "progress": 2.9383123917153924
+        },
+        "Car B": {
+            "position": 8,
+            "point to": 8,
+            "point from": 44,
+            "progress": 2.1034156994089086
+        }
+    },
+    {
+        "time": 15,
+        "Car A": {
+            "position": 48,
+            "point to": 48,
+            "point from": 11,
+            "progress": 1.9383123917153924
+        },
+        "Car B": {
+            "position": 8,
+            "point to": 8,
+            "point from": 44,
+            "progress": 0.6034156994089086
+        }
+    },
+    {
+        "time": 16,
+        "Car A": {
+            "position": 48,
+            "point to": 48,
+            "point from": 11,
+            "progress": 0.9383123917153924
+        },
+        "Car B": {
+            "position": 8,
+            "point to": 8,
+            "point from": 44,
+            "progress": 0.0
+        }
+    },
+    {
+        "time": 17,
+        "Car A": {
+            "position": 48,
+            "point to": 48,
+            "point from": 11,
+            "progress": 0.0
+        },
+        "Car B": {
+            "position": 36,
+            "point to": 36,
+            "point from": 8,
+            "progress": 5.7405908880389855
+        }
+    },
+    {
+        "time": 18,
+        "crossed": "yes",
+        "Car A": {
+            "position": 48,
+            "point to": 48,
+            "point from": 11,
+            "progress": 0.0
+        },
+        "Car B": {
+            "position": 36,
+            "point to": 36,
+            "point from": 8,
+            "progress": 5.7405908880389855
+        }
+    }
+]
